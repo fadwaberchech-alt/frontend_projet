@@ -1,0 +1,98 @@
+<div class="max-w-2xl mx-auto mt-12 bg-white dark:bg-gray-900 shadow-2xl rounded-2xl overflow-hidden">
+
+  <!-- Header -->
+  <div class="px-6 py-5 bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500">
+    <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+      ✏️ Modifier Utilisateur
+    </h2>
+    <p class="text-sm text-yellow-100">
+      Mettre à jour les informations de l’utilisateur
+    </p>
+  </div>
+
+  <!-- Form -->
+  <form class="p-6 space-y-5">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div>
+        <label class="block text-sm font-semibold text-orange-600 dark:text-orange-400 mb-1">
+          Nom
+        </label>
+        <input type="text" value="Nouveau Nom"
+          class="w-full rounded-xl border border-orange-200 dark:border-orange-600
+                 bg-orange-50 dark:bg-gray-800 px-4 py-2.5 text-sm
+                 focus:ring-2 focus:ring-orange-400 focus:border-orange-400 outline-none">
+      </div>
+
+      <div>
+        <label class="block text-sm font-semibold text-yellow-600 dark:text-yellow-400 mb-1">
+          Prénom
+        </label>
+        <input type="text" value="Nouveau Prénom"
+          class="w-full rounded-xl border border-yellow-200 dark:border-yellow-600
+                 bg-yellow-50 dark:bg-gray-800 px-4 py-2.5 text-sm
+                 focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 outline-none">
+      </div>
+    </div>
+
+    <div>
+      <label class="block text-sm font-semibold text-red-600 dark:text-red-400 mb-1">
+        Email
+      </label>
+      <input type="email" value="john.doe@email.com"
+        class="w-full rounded-xl border border-red-200 dark:border-red-600
+               bg-red-50 dark:bg-gray-800 px-4 py-2.5 text-sm
+               focus:ring-2 focus:ring-red-400 focus:border-red-400 outline-none">
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div>
+        <label class="block text-sm font-semibold text-blue-600 dark:text-blue-400 mb-1">
+          Date de naissance
+        </label>
+        <input type="date" value="1998-05-12"
+          class="w-full rounded-xl border border-blue-200 dark:border-blue-600
+                 bg-blue-50 dark:bg-gray-800 px-4 py-2.5 text-sm
+                 focus:ring-2 focus:ring-blue-400 focus:border-blue-400 outline-none">
+      </div>
+
+      <div>
+        <label class="block text-sm font-semibold text-green-600 dark:text-green-400 mb-1">
+          Téléphone
+        </label>
+        <input type="tel" value="12345678"
+          class="w-full rounded-xl border border-green-200 dark:border-green-600
+                 bg-green-50 dark:bg-gray-800 px-4 py-2.5 text-sm
+                 focus:ring-2 focus:ring-green-400 focus:border-green-400 outline-none">
+      </div>
+    </div>
+
+    <!-- Password option -->
+    <div class="bg-yellow-50 dark:bg-gray-800 p-4 rounded-xl border border-yellow-200 dark:border-gray-700">
+      <label class="block text-sm font-semibold text-yellow-700 dark:text-yellow-400 mb-1">
+        Nouveau mot de passe (optionnel)
+      </label>
+      <input type="password"
+        class="w-full rounded-lg border border-yellow-300 dark:border-yellow-600
+               bg-white dark:bg-gray-900 px-4 py-2 text-sm
+               focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 outline-none"
+        placeholder="Laisser vide pour ne pas changer">
+    </div>
+
+    <!-- Actions -->
+    <div class="flex justify-end gap-3 pt-5">
+      <button type="button"
+        class="px-5 py-2.5 rounded-xl border border-gray-300
+               text-gray-600 hover:bg-gray-100 transition">
+        Annuler
+      </button>
+
+      <button type="submit"
+        class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-orange-500 to-red-500
+               text-white font-bold shadow-lg hover:scale-105 transition-transform">
+        🔄 Mettre à jour
+      </button>
+    </div>
+
+  </form>
+</div>

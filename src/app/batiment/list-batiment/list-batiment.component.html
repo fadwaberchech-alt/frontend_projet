@@ -1,0 +1,53 @@
+<div class="max-w-7xl mx-auto mt-12 bg-white shadow-2xl rounded-2xl p-6">
+
+  <!-- Header -->
+  <div class="flex justify-between items-center mb-6">
+    <h2 class="text-3xl font-extrabold text-orange-600">
+      🧱 Liste des matériaux
+    </h2>
+
+    <button
+      routerLink="/materiaux/add"
+      class="px-5 py-2 rounded-xl bg-gradient-to-r from-orange-500 to-yellow-500
+             text-white font-semibold hover:scale-105 transition">
+      ➕ Ajouter
+    </button>
+  </div>
+
+  <!-- Table -->
+  <div class="overflow-x-auto">
+    <table class="w-full border-collapse rounded-xl overflow-hidden">
+
+      <thead class="bg-orange-100 text-orange-800">
+        <tr>
+          <th class="px-4 py-3 text-left">ID</th>
+          <th class="px-4 py-3 text-left">Nom</th>
+          <th class="px-4 py-3 text-left">Description</th>
+          <th class="px-4 py-3 text-left">Type</th>
+          <th class="px-4 py-3 text-center">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody class="divide-y">
+        <tr class="hover:bg-orange-50">
+          <td class="px-4 py-3">1</td>
+          <td class="px-4 py-3 font-semibold">Ciment</td>
+          <td class="px-4 py-3">Matériau de construction</td>
+          <td class="px-4 py-3">Solide</td>
+          <td class="px-4 py-3 flex justify-center gap-2">
+            <button
+              class="px-3 py-1 rounded-lg bg-blue-500 text-white hover:bg-blue-600">
+              ✏️
+            </button>
+            <button
+              class="px-3 py-1 rounded-lg bg-red-500 text-white hover:bg-red-600">
+              🗑️
+            </button>
+          </td>
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+
+</div>
